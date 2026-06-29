@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bedah Situs IAI & IAPI - Nazma Nur Fauzy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+    <div class="bg-grid"></div>
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+
+    <div id="progress"></div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-inner container">
+            <a href="#beranda" class="logo">
+                <div class="logo-mark">N</div>
+                <span class="logo-text">Nazma Nur Fauzy<span class="dot">.</span>A6</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#organisasi">Bedah Situs</a></li>
+                <li><a href="#perbandingan">Perbandingan</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#profil">Profil</a></li>
+            </ul>
+            <div style="display:flex;gap:.5rem;align-items:center;">
+                <button class="theme-toggle" id="themeToggle" title="Ubah Tema">
+                    <span class="moon">🌙</span>
+                    <span class="sun">☀️</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO -->
+    <header class="hero section" id="beranda">
+        <div class="hero-grid container">
+            <div class="hero-left fade-in">
+                <div class="badge">
+                    <div class="pulse"></div>
+                    Tugas Audit I — A6
+                </div>
+                <h1 class="hero-title">
+                    Mengenal <br>
+                    <span class="accent">IAI</span> & <span class="accent-2">IAPI</span><span class="cursor-blink">?</span>
+                </h1>
+                <p class="hero-sub">
+                    Analisis mendalam, pemahaman, dan bedah isi situs web resmi otoritas profesi akuntansi terbesar di Indonesia untuk memenuhi tugas pra-UAS.
+                </p>
+                <div class="hero-actions">
+                    <a href="#organisasi" class="btn-primary">Mulai Eksplorasi</a>
+                    <a href="#quiz" class="btn-ghost">Uji Pemahaman</a>
+                </div>
+                <div class="hero-stats" id="heroStats">
+                    <div>
+                        <div class="stat-num" data-target="1957">0</div>
+                        <div class="stat-label">Pendirian IAI</div>
+                    </div>
+                    <div>
+                        <div class="stat-num" data-target="2007">0</div>
+                        <div class="stat-label">Pendirian IAPI</div>
+                    </div>
+                    <div>
+                        <div class="stat-num" data-target="60000">0</div>
+                        <div class="stat-label">Akuntan Terdaftar</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right fade-in">
+                <div class="orbit">
+                    <div class="orb orb-center">
+                        <span>AKUNTAN</span>
+                        <span class="orb-sub">INDONESIA</span>
+                    </div>
+                    <div class="orb orb-iai">IAI</div>
+                    <div class="orb orb-iapi">IAPI</div>
+                    <div class="orb orb-ca">CA</div>
+                    <div class="orb orb-cpa">CPA</div>
+                </div>
+            </div>
+        </div>
+      
+        <div class="scroll-hint">
+    </header>
+
+    <!-- 2. BEDAH SITUS -->
+    <section class="section section-alt" id="organisasi">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Eksplorasi Digital</span>
+                <h2>Hasil Bedah <em>Situs Resmi</em></h2>
+                <p>Menganalisis arsitektur informasi, segmen pasar, dan fungsionalitas dari domain iaiglobal.or.id dan iapi.or.id.</p>
+            </div>
+            <div class="search-wrap fade-in">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Ketik kata kunci (misal: 'Pengguna', 'Isi', 'CPA')...">
+            </div>
+            <div class="org-grid">
+                <!-- IAI -->
+                <div class="org-card fade-in" id="card-iai">
+                    <div class="org-head">
+                        <div class="org-icon iai-color">IAI</div>
+                        <div class="org-tag">iaiglobal.or.id</div>
+                    </div>
+                    <h3>Ikatan Akuntan Indonesia</h3>
+                    <p>Wadah induk organisasi profesi yang membawahi seluruh kompartemen akuntan di Indonesia.</p>
+                    <ul class="org-points">
+                        <li><span></span><b>Pengguna Utama:</b> Akuntan Pendidik, Manajemen, Sektor Publik, Mahasiswa.</li>
+                        <li><span></span><b>Peruntukan:</b> Standarisasi Keuangan Nasional & Sertifikasi CA.</li>
+                        <li><span></span><b>Isi Utama:</b> Standar Akuntansi Keuangan (SAK), Keanggotaan, Pelatihan PPL.</li>
+                    </ul>
+                    <button class="card-cta" onclick="toggleDetail('iai')">Buka Detail Bedah Situs</button>
+                    <div class="detail-box" id="detail-iai">
+                        <h4>🔍 Detail Pembedahan Situs IAI:</h4>
+                        <ul>
+                            <li><b>1. Pengguna Situs:</b> Diperuntukkan bagi ekosistem akuntansi menyeluruh, mencakup Akuntan Manajemen, Akuntan Pendidik, Akuntan Sektor Publik, Akuntan Syariah, hingga mahasiswa aktif jurusan akuntansi (IAI Afiliasi Kampus).</li>
+                            <li><b>2. Peruntukan Situs:</b> Berfungsi sebagai pusat regulasi penyusunan Standar Akuntansi Keuangan (SAK), pengawasan kode etik profesi non-publik, Pendidikan Profesional Berkelanjutan (PPL), serta gerbang sertifikasi <i>Chartered Accountant</i> (CA).</li>
+                            <li><b>3. Isi di Dalamnya:</b> Dokumen SAK terbaru, portal pendaftaran ujian CA, jadwal pelatihan PPL, berita regulasi keuangan, majalah akuntan, serta sistem registrasi keanggotaan nasional terintegrasi.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- IAPI -->
+                <div class="org-card alt fade-in" id="card-iapi">
+                    <div class="org-head">
+                        <div class="org-icon iapi-color">IAPI</div>
+                        <div class="org-tag">iapi.or.id</div>
+                    </div>
+                    <h3>Institut Akuntan Publik Indonesia</h3>
+                    <p>Organisasi profesi yang berfokus secara eksklusif pada bidang pengauditan laporan keuangan eksternal.</p>
+                    <ul class="org-points">
+                        <li><span></span><b>Pengguna Utama:</b> Akuntan Publik (Auditor), Rekan KAP, Calon CPA.</li>
+                        <li><span></span><b>Peruntukan:</b> Regulasi Audit, Mutu Praktik Praktisi, & Sertifikasi CPA.</li>
+                        <li><span></span><b>Isi Utama:</b> SPAP, Direktori Legal KAP/AP, Pendaftaran Ujian CPA.</li>
+                    </ul>
+                    <button class="card-cta" onclick="toggleDetail('iapi')">Buka Detail Bedah Situs</button>
+                    <div class="detail-box" id="detail-iapi">
+                        <h4>🔍 Detail Pembedahan Situs IAPI:</h4>
+                        <ul>
+                            <li><b>1. Pengguna Situs:</b> Khusus ditargetkan untuk profesi Akuntan Publik (AP), praktisi audit di Kantor Akuntan Publik (KAP), regulator keuangan, serta akademisi/calon praktisi yang mengincar gelar <i>Certified Public Accountant</i> (CPA).</li>
+                            <li><b>2. Peruntukan Situs:</b> Sebagai pilar utama penegakan kredibilitas laporan keuangan melalui penetapan Standar Profesional Akuntan Publik (SPAP), pengawasan mutu KAP, serta penyelenggaraan sertifikasi CPA Indonesia.</li>
+                            <li><b>3. Isi di Dalamnya:</b> Database SPAP, Direktori Resmi KAP dan AP seluruh Indonesia, pusat informasi ujian CPA, pengumuman regulasi sanksi, serta jadwal PPL khusus auditing.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PERBANDINGAN -->
+    <section class="section" id="perbandingan">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Komparasi Sintesis</span>
+                <h2>Matriks <em>Perbandingan</em></h2>
+                <p>Ringkasan komparatif hasil bedah kedua situs web sebagai basis penarikan kesimpulan akhir tugas.</p>
+            </div>
+            <div class="compare fade-in">
+                <div class="compare-col iai-col">
+                    <div class="compare-tag">IAIGLOBAL.OR.ID</div>
+                    <h3>Fokus General & Finansial</h3>
+                    <ul>
+                        <li><b>Sifat Organisasi:</b><span>Induk Organisasi (Generalis)</span></li>
+                        <li><b>Sertifikasi Utama:</b><span>CA (Chartered Accountant)</span></li>
+                        <li><b>Output Standar:</b><span>SAK (Standar Akuntansi Keuangan)</span></li>
+                        <li><b>Ruang Lingkup:</b><span>Penyusunan Lap. Keuangan</span></li>
+                    </ul>
+                </div>
+                <div class="compare-vs">VS</div>
+                <div class="compare-col iapi-col">
+                    <div class="compare-tag">IAPI.OR.ID</div>
+                    <h3>Fokus Spesifik & Auditing</h3>
+                    <ul>
+                        <li><b>Sifat Organisasi:</b><span>Asosiasi Spesialis (Auditor Eksternal)</span></li>
+                        <li><b>Sertifikasi Utama:</b><span>CPA (Certified Public Accountant)</span></li>
+                        <li><b>Output Standar:</b><span>SPAP (Standar Profesional Akuntan Publik)</span></li>
+                        <li><b>Ruang Lingkup:</b><span>Pemeriksaan (Audit) Lap. Keuangan</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="info-grid">
+                <div class="accordion fade-in">
+                    <div class="acc">
+                        <button onclick="toggleAcc(this)">✨ Kesimpulan Umum Bedah Situs <span>+</span></button>
+                        <div class="panel">
+                            <p>Kedua situs web merupakan representasi digital dari pilar akuntansi di Indonesia. Jika <b>iaiglobal.or.id</b> adalah panduan cara "membangun dan menyusun rumah" (Laporan Keuangan), maka <b>iapi.or.id</b> adalah panduan bagi tim ahli untuk "memeriksa kelayakan dan keamanan struktur rumah" tersebut (Audit).</p>
+                        </div>
+                    </div>
+                    <div class="acc">
+                        <button onclick="toggleAcc(this)">👥 Kesimpulan Segmentasi Pengguna <span>+</span></button>
+                        <div class="panel">
+                            <p>Situs IAI terbuka luas bagi seluruh spektrum profesi akuntansi termasuk internal perusahaan, pemerintahan, dosen, dan mahasiswa akuntansi. Sedangkan situs IAPI memiliki segmentasi pengguna yang sempit dan mendalam, yakni hanya berfokus pada Akuntan Publik yang menerbitkan opini audit atas laporan keuangan.</p>
+                        </div>
+                    </div>
+                    <div class="acc">
+                        <button onclick="toggleAcc(this)">🚀 Kesimpulan Nilai Guna (Peruntukan) <span>+</span></button>
+                        <div class="panel">
+                            <p>Situs IAI diperuntukkan untuk menjaga kualitas standar akuntansi komersial umum di Indonesia (SAK). Sementara situs IAPI diperuntukkan untuk menjamin independensi, kualitas, regulasi pemeriksaan keuangan, serta legalitas hukum para praktisi KAP di Indonesia melalui SPAP.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fact-cards fade-in">
+                    <div class="fact">
+                        <div class="fact-num">SAK</div>
+                        <p>Diterbitkan oleh IAI untuk menstandardisasi cara pencatatan transaksi keuangan korporasi dan entitas di Indonesia.</p>
+                    </div>
+                    <div class="fact alt">
+                        <div class="fact-num">SPAP</div>
+                        <p>Diterbitkan oleh IAPI sebagai aturan baku prosedur pengauditan agar hasil opini auditor dapat dipertanggungjawabkan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. QUIZ -->
+    <section class="section section-alt" id="quiz">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Interactive Evaluation</span>
+                <h2>Uji <em>Pemahaman</em></h2>
+                <p>Uji sejauh mana pemahamanmu mengenai hasil bedah situs organisasi akuntansi IAI & IAPI melalui mini kuis interaktif.</p>
+            </div>
+            <div class="quiz-wrap fade-in">
+                <div id="quizContainer">
+                    <div class="quiz-head">
+                        <div class="quiz-progress">
+                            <div class="qp-bar"><div class="qp-fill" id="quizProgressFill"></div></div>
+                            <div class="qp-meta" id="quizQuestionNum">Soal 1 dari 5</div>
+                        </div>
+                        <div class="quiz-score">Skor Saat Ini: <span id="currentScore">0</span></div>
+                    </div>
+                    <h3 class="q-text" id="questionText">Memuat pertanyaan...</h3>
+                    <div class="q-options" id="optionsContainer"></div>
+                    <div class="q-feedback" id="feedbackText"></div>
+                </div>
+                <div id="resultContainer" class="quiz-result" style="display:none;">
+                    <h3>Sesi Evaluasi Selesai!</h3>
+                    <div class="result-score" id="finalScore">0<small>/100</small></div>
+                    <p id="resultMsg"></p>
+                    <button class="btn-primary" onclick="resetQuiz()">Ulangi Kuis</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PROFIL -->
+    <section class="section" id="profil">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Author Profile</span>
+                <h2>Identitas <em>Konseptor</em></h2>
+                <p>Mahasiswa penyusun laporan tugas pembedahan situs web sistem akuntansi Indonesia.</p>
+            </div>
+            <div class="profile container">
+                <div class="profile-card fade-in">
+                    <div class="profile-bg"></div>
+                    <div class="profile-avatar">
+                        NN
+                        <div class="avatar-ring"></div>
+                    </div>
+                    <h3>Nazma Nur Fauzy</h3>
+                    <div class="profile-meta">
+                        <div class="chip">NIM: 24253156</div>
+                        <div class="chip">Kelas: A6</div>
+                    </div>
+                    <p class="profile-bio">
+                        Mahasiswa Program Studi Akuntansi yang memiliki ketertarikan tinggi pada integrasi sistem informasi akuntansi, audit pelaporan keuangan digital, dan desain antarmuka aplikasi web modern.
+                    </p>
+                    <div class="profile-skills">
+                        <span>Financial Accounting</span>
+                        <span>Web Audit Analysis</span>
+                        <span>UI/UX Enthusiast</span>
+                    </div>
+                    <div class="profile-socials">
+                        <a href="https://instagram.com/" target="_blank" class="social ig">@_fairystars11</a>
+                        <a href="mailto:nazma@example.com" class="social mail">fauzynurnazma@gmail.com</a>
+                        <a href="#beranda" class="social up">↑ Kembali ke Atas</a>
+                    </div>
+                </div>
+                <div class="profile-side fade-in">
+                    <div class="side-card highlight">
+                        <div class="side-label">Target Capaian Tugas</div>
+                        <div class="side-value">Masuk dalam "3 Mahasiswa Terbaik" & Memenangkan Reward Dosen! 🏆</div>
+                    </div>
+                    <div class="side-card">
+                        <div class="side-label">Mata Kuliah</div>
+                        <div class="side-value">Audit I</div>
+                    </div>
+                    <div class="side-card">
+                        <div class="side-label">Dosen Pengampu</div>
+                        <div class="side-value">Herlinawati Gultom</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner container">
+            <div>
+                <a href="#beranda" class="logo">
+                    <div class="logo-mark">N</div>
+                    <span class="logo-text">Nazma<span class="dot">.</span>web</span>
+                </a>
+                <p>Bedah Situs Web Edukatif IAI & IAPI — Proyek Berbasis Responsif & Interaktif.</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://iaiglobal.or.id" target="_blank">IAI Global</a>
+                <a href="https://iapi.or.id" target="_blank">IAPI Resmi</a>
+            </div>
+            <div class="footer-copy">&copy; 2026 NAZMA NUR FAUZY. STIE Gema Widya Bangsa</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
